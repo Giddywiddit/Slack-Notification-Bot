@@ -12,7 +12,7 @@ A Python bot that posts formatted alerts and CI/CD pipeline status updates to Sl
 ## Project structure
 
 ```
-slack-notification-bot/
+Slack-Notification-Bot/
 ├── app.py               # Core functions: post_message, post_alert, post_pipeline_status
 ├── slash_commands.py    # Flask server handling /ping, /status and /help
 ├── requirements.txt
@@ -24,8 +24,8 @@ slack-notification-bot/
 
 **1. Clone and install dependencies**
 ```bash
-git clone https://github.com/your-username/slack-notification-bot.git
-cd slack-notification-bot
+git clone https://github.com/your-username/Slack-Notification-Bot.git
+cd Slack-Notification-Bot
 pip install -r requirements.txt
 ```
 
